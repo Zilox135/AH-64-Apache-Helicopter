@@ -5,6 +5,7 @@ The AH-64 Apache Helicopter can be unlocked with the vehicle crafting skill maga
  
 Missiles can be fired from the helicopter by pressing G while you have the helicopter missile ammo in your inventory. Alternatively you can use the number keys to fire each weapon individually, numbers 1 and 2 are used for the helicopter.
 
+> [!IMPORTANT]
 > **The fire button can be configured under the Options > Keyboard/Mouse (or Controller) settings menu under the Vehicle section!**
 
 # Features
