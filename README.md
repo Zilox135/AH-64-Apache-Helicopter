@@ -11,7 +11,7 @@ There are 4 new vehicle mods to change the functionality of the turret. A burst 
 The fire button can be configured under the Options > Keyboard/Mouse (or Controller) settings menu under the Vehicle section!
 
 # Features
-- Functional missiles
+- Functional missile system
 - Faster flying speed
 - 2 seats
 - Larger storage
