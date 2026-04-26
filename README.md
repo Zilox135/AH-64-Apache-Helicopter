@@ -1,5 +1,5 @@
 # General
-This mod adds an AH-64 Apache Helicopter. The controls are the same as the gyrocopter, except W will lift you upward instead of forward like a helicopter would.  
+This mod adds an AH-64 Apache Helicopter. The controls are the same as the gyrocopter, except W will lift you upward instead of forward.
 
 The AH-64 Apache Helicopter can be unlocked with the vehicle crafting skill magazine at level 100. You can also find the parts bundle for completing tier 5 and 6 quests.  
 
